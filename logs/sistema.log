@@ -1,0 +1,90 @@
+2026-06-30 22:31:43,384 - INFO - === INICIO DE PRUEBAS ===
+2026-06-30 22:31:43,386 - INFO - Cliente registrado: Ana Pérez
+2026-06-30 22:31:43,386 - INFO - Cliente registrado: Carlos Gómez
+2026-06-30 22:31:43,387 - ERROR - Error con cliente  - Error: El nombre debe tener al menos 3 caracteres
+2026-06-30 22:31:43,387 - ERROR - Error con cliente Juan - Error: La identificación debe tener al menos 5 dígitos
+2026-06-30 22:31:43,387 - ERROR - Error con cliente María López - Error: Formato de email inválido
+2026-06-30 22:31:43,387 - INFO - Servicio creado: Sala: Sala Ejecutiva (Capacidad: 10 personas) - $50.0/hora
+2026-06-30 22:31:43,388 - INFO - Servicio creado: Equipo: Laptop Dell (Tipo: Computador) - $30.0/día
+2026-06-30 22:31:43,388 - INFO - Servicio creado: Asesoría: Python Avanzado (Nivel: Avanzado) - $80.0/hora
+2026-06-30 22:31:43,388 - ERROR - Error al crear servicio con precio negativo - Error: El precio no puede ser negativo
+2026-06-30 22:31:43,388 - INFO - Reserva creada: 26cfa26e - Costo: $150.00
+2026-06-30 22:31:43,388 - INFO - Reserva creada: c988d9e0 - Costo: $187.50
+2026-06-30 22:31:43,389 - INFO - Reserva creada: 3685661e - Costo: $144.00
+2026-06-30 22:31:43,389 - ERROR - Error al crear reserva con duración inválida - Error: La duración debe ser mayor a 0
+2026-06-30 22:31:43,389 - INFO - Reserva 26cfa26e cancelada
+2026-06-30 22:31:43,389 - INFO - Reserva c988d9e0 completada
+2026-06-30 22:31:43,389 - INFO - Reserva 3685661e cancelada
+2026-06-30 22:31:43,390 - INFO - === FIN DE PRUEBAS ===
+2026-06-30 22:36:06,652 - INFO - === INICIO DE PRUEBAS ===
+2026-06-30 22:36:06,653 - INFO - Cliente registrado: Ana Pérez
+2026-06-30 22:36:06,653 - INFO - Cliente registrado: Carlos Gómez
+2026-06-30 22:36:06,653 - ERROR - Error con cliente  - Error: El nombre debe tener al menos 3 caracteres
+2026-06-30 22:36:06,653 - ERROR - Error con cliente Juan - Error: La identificación debe tener al menos 5 dígitos
+2026-06-30 22:36:06,654 - ERROR - Error con cliente María López - Error: Formato de email inválido
+2026-06-30 22:36:06,655 - INFO - Servicio creado: Sala: Sala Ejecutiva (Capacidad: 10 personas) - $50.0/hora
+2026-06-30 22:36:06,656 - INFO - Servicio creado: Equipo: Laptop Dell (Tipo: Computador) - $30.0/día
+2026-06-30 22:36:06,656 - INFO - Servicio creado: Asesoría: Python Avanzado (Nivel: Avanzado) - $80.0/hora
+2026-06-30 22:36:06,656 - ERROR - Error al crear servicio con precio negativo - Error: El precio no puede ser negativo
+2026-06-30 22:36:06,657 - INFO - Reserva creada: 6855205e - Costo: $150.00
+2026-06-30 22:36:06,658 - INFO - Reserva creada: b774cad0 - Costo: $187.50
+2026-06-30 22:36:06,658 - INFO - Reserva creada: e50b86e1 - Costo: $144.00
+2026-06-30 22:36:06,658 - ERROR - Error al crear reserva con duración inválida - Error: La duración debe ser mayor a 0
+2026-06-30 22:36:06,660 - INFO - Reserva 6855205e cancelada
+2026-06-30 22:36:06,660 - INFO - Reserva b774cad0 completada
+2026-06-30 22:36:06,660 - INFO - Reserva e50b86e1 cancelada
+2026-06-30 22:36:06,661 - INFO - === FIN DE PRUEBAS ===
+2026-06-30 22:36:18,066 - INFO - === INICIO DE PRUEBAS ===
+2026-06-30 22:36:18,067 - INFO - Cliente registrado: Ana Pérez
+2026-06-30 22:36:18,067 - INFO - Cliente registrado: Carlos Gómez
+2026-06-30 22:36:18,067 - ERROR - Error con cliente  - Error: El nombre debe tener al menos 3 caracteres
+2026-06-30 22:36:18,068 - ERROR - Error con cliente Juan - Error: La identificación debe tener al menos 5 dígitos
+2026-06-30 22:36:18,068 - ERROR - Error con cliente María López - Error: Formato de email inválido
+2026-06-30 22:36:18,069 - INFO - Servicio creado: Sala: Sala Ejecutiva (Capacidad: 10 personas) - $50.0/hora
+2026-06-30 22:36:18,069 - INFO - Servicio creado: Equipo: Laptop Dell (Tipo: Computador) - $30.0/día
+2026-06-30 22:36:18,070 - INFO - Servicio creado: Asesoría: Python Avanzado (Nivel: Avanzado) - $80.0/hora
+2026-06-30 22:36:18,070 - ERROR - Error al crear servicio con precio negativo - Error: El precio no puede ser negativo
+2026-06-30 22:36:18,071 - INFO - Reserva creada: 5306ea1c - Costo: $150.00
+2026-06-30 22:36:18,072 - INFO - Reserva creada: 7273d1de - Costo: $187.50
+2026-06-30 22:36:18,073 - INFO - Reserva creada: 2f5edc66 - Costo: $144.00
+2026-06-30 22:36:18,074 - ERROR - Error al crear reserva con duración inválida - Error: La duración debe ser mayor a 0
+2026-06-30 22:36:18,074 - INFO - Reserva 5306ea1c cancelada
+2026-06-30 22:36:18,074 - INFO - Reserva 7273d1de completada
+2026-06-30 22:36:18,075 - INFO - Reserva 2f5edc66 cancelada
+2026-06-30 22:36:18,076 - INFO - === FIN DE PRUEBAS ===
+2026-06-30 23:12:29,146 - INFO - === INICIO DE PRUEBAS ===
+2026-06-30 23:12:29,149 - INFO - Cliente registrado: Ana Pérez
+2026-06-30 23:12:29,149 - INFO - Cliente registrado: Carlos Gómez
+2026-06-30 23:12:29,149 - ERROR - Error con cliente  - Error: El nombre debe tener al menos 3 caracteres
+2026-06-30 23:12:29,150 - ERROR - Error con cliente Juan - Error: La identificación debe tener al menos 5 dígitos
+2026-06-30 23:12:29,150 - ERROR - Error con cliente María López - Error: Formato de email inválido
+2026-06-30 23:12:29,151 - INFO - Servicio creado: Sala: Sala Ejecutiva (Capacidad: 10 personas) - $50.0/hora
+2026-06-30 23:12:29,151 - INFO - Servicio creado: Equipo: Laptop Dell (Tipo: Computador) - $30.0/día
+2026-06-30 23:12:29,151 - INFO - Servicio creado: Asesoría: Python Avanzado (Nivel: Avanzado) - $80.0/hora
+2026-06-30 23:12:29,151 - ERROR - Error al crear servicio con precio negativo - Error: El precio no puede ser negativo
+2026-06-30 23:12:29,152 - INFO - Reserva creada: c96dd21b - Costo: $150.00
+2026-06-30 23:12:29,153 - INFO - Reserva creada: fbe76da5 - Costo: $187.50
+2026-06-30 23:12:29,155 - INFO - Reserva creada: 351c4a63 - Costo: $144.00
+2026-06-30 23:12:29,160 - ERROR - Error al crear reserva con duración inválida - Error: La duración debe ser mayor a 0
+2026-06-30 23:12:29,161 - INFO - Reserva c96dd21b cancelada
+2026-06-30 23:12:29,162 - INFO - Reserva fbe76da5 completada
+2026-06-30 23:12:29,162 - INFO - Reserva 351c4a63 cancelada
+2026-06-30 23:12:29,163 - INFO - === FIN DE PRUEBAS ===
+2026-06-30 23:14:23,532 - INFO - === INICIO DE PRUEBAS ===
+2026-06-30 23:14:23,533 - INFO - Cliente registrado: Ana Pérez
+2026-06-30 23:14:23,534 - INFO - Cliente registrado: Carlos Gómez
+2026-06-30 23:14:23,534 - ERROR - Error con cliente  - Error: El nombre debe tener al menos 3 caracteres
+2026-06-30 23:14:23,534 - ERROR - Error con cliente Juan - Error: La identificación debe tener al menos 5 dígitos
+2026-06-30 23:14:23,535 - ERROR - Error con cliente María López - Error: Formato de email inválido
+2026-06-30 23:14:23,535 - INFO - Servicio creado: Sala: Sala Ejecutiva (Capacidad: 10 personas) - $50.0/hora
+2026-06-30 23:14:23,535 - INFO - Servicio creado: Equipo: Laptop Dell (Tipo: Computador) - $30.0/día
+2026-06-30 23:14:23,536 - INFO - Servicio creado: Asesoría: Python Avanzado (Nivel: Avanzado) - $80.0/hora
+2026-06-30 23:14:23,536 - ERROR - Error al crear servicio con precio negativo - Error: El precio no puede ser negativo
+2026-06-30 23:14:23,536 - INFO - Reserva creada: 892d38b9 - Costo: $150.00
+2026-06-30 23:14:23,537 - INFO - Reserva creada: f94af4c8 - Costo: $187.50
+2026-06-30 23:14:23,537 - INFO - Reserva creada: 95b81501 - Costo: $144.00
+2026-06-30 23:14:23,537 - ERROR - Error al crear reserva con duración inválida - Error: La duración debe ser mayor a 0
+2026-06-30 23:14:23,538 - INFO - Reserva 892d38b9 cancelada
+2026-06-30 23:14:23,538 - INFO - Reserva f94af4c8 completada
+2026-06-30 23:14:23,539 - INFO - Reserva 95b81501 cancelada
+2026-06-30 23:14:23,539 - INFO - === FIN DE PRUEBAS ===
